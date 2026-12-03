@@ -2,7 +2,7 @@
 cask "defakto-cli" do
   desc "Defakto CLI"
   homepage "https://defakto.security"
-  version "0.37.0"
+  version "0.39.0"
 
   livecheck do
     skip "Auto-generated on release."
@@ -12,23 +12,23 @@ cask "defakto-cli" do
 
   on_macos do
     on_intel do
-      url "https://defakto-releases.s3.us-west-2.amazonaws.com/defakto-cli/v0.37.0/defakto-cli-v0.37.0-darwin-amd64.tar.gz"
-      sha256 "9866aeb99ad335901651d93159fe0fc2e7a939d149dc084b1ecdfdc7a63c64c1"
+      url "https://defakto-releases.s3.us-west-2.amazonaws.com/defakto-cli/v0.39.0/defakto-cli-v0.39.0-darwin-amd64.tar.gz"
+      sha256 "9c16bac7bb3548ae60f113079e56df93d37ca365dffdd98effa4a4326c349e1e"
     end
     on_arm do
-      url "https://defakto-releases.s3.us-west-2.amazonaws.com/defakto-cli/v0.37.0/defakto-cli-v0.37.0-darwin-arm64.tar.gz"
-      sha256 "7ad6019b4536cae429a91d0a66815e9f966b4bb191b0e720d007fc4ad3cc3b16"
+      url "https://defakto-releases.s3.us-west-2.amazonaws.com/defakto-cli/v0.39.0/defakto-cli-v0.39.0-darwin-arm64.tar.gz"
+      sha256 "c6f29ed8df376c940a6e4cf51097348274bc977bcd8bb4d1038fa75c4424ffdf"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://defakto-releases.s3.us-west-2.amazonaws.com/defakto-cli/v0.37.0/defakto-cli-v0.37.0-linux-amd64.tar.gz"
-      sha256 "10aeefa2206f6ec204f031862c46878789212ed717f1b25478722baa44683f53"
+      url "https://defakto-releases.s3.us-west-2.amazonaws.com/defakto-cli/v0.39.0/defakto-cli-v0.39.0-linux-amd64.tar.gz"
+      sha256 "98efcdf3c5d49600502be599737b4303b824fa6816459978aff79ee8b48e9eb6"
     end
     on_arm do
-      url "https://defakto-releases.s3.us-west-2.amazonaws.com/defakto-cli/v0.37.0/defakto-cli-v0.37.0-linux-arm64.tar.gz"
-      sha256 "6ab3153994220201476c2fd8fa214eb92260a12d9c528e650031c1b6315458dc"
+      url "https://defakto-releases.s3.us-west-2.amazonaws.com/defakto-cli/v0.39.0/defakto-cli-v0.39.0-linux-arm64.tar.gz"
+      sha256 "2f2c649d9518ae675f197392598c16dfe6340e41577512c0955ee315580b3fde"
     end
   end
 
